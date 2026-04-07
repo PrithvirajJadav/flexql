@@ -1,0 +1,17 @@
+# Build outputs
+/bin/
+/build/
+
+# Runtime data
+/data/catalog.bin
+/data/tables/
+/data/indexes/
+/data/wal/
+
+# Compiler byproducts
+*.o
+*.d
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
